@@ -65,7 +65,7 @@ customer_data_cleaner/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Alinps/customer_data_cleaner
 ```
 
 ### 2. Navigate to the project directory
